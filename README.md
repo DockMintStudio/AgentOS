@@ -91,7 +91,7 @@ AgentOS is being designed around a local-first architecture.
 | Application | Desktop application |
 | Operating System | Windows initially |
 | Source Code | GitHub |
-| License | MIT (planned) |
+| License | MIT  |
 
 The final technology stack will be documented as development progresses.
 
